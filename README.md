@@ -1,5 +1,100 @@
-CRUD Operations with Spring BootThis repository contains a simple, functional example of a CRUD (Create, Read, Update, Delete) application built using the Spring Boot framework.FeaturesCreate: Add new records to the database.Read: Retrieve and view existing records.Update: Modify existing records.Delete: Remove records from the database.Technologies UsedJava: The core programming language.Spring Boot: The framework used to build the application.Maven: Dependency management and build automation tool.Getting StartedTo get a copy of the project up and running on your local machine, follow these steps.Prerequisites:Java Development Kit (JDK) 8 or higherMavenAn IDE (e.g., IntelliJ, VS Code, Eclipse) with Spring Boot supportInstallation:Clone the repository:git clone [https://github.com/iPlus200/CRUD.git](https://github.com/iPlus200/CRUD.git)
-Navigate to the project directory:cd CRUD
-Build the project using Maven:mvn clean install
-UsageTo run the application, use the following command from the project root directory:mvn spring-boot:run
-The application will start on the default port (8080). You can then use an API client (like Postman or a web browser) to interact with the CRUD endpoints.Project Structure.mvn: Maven wrapper files.src: The source code directory.pom.xml: The Maven project object model file, which contains all project dependencies and configuration.ContributingFeel free to fork the repository and contribute. Pull requests are welcome.
+
+Markdown View 
+AA
+CRUD Operations using Spring Boot
+A simple, functional example of a CRUD (Create, Read, Update, Delete) application using the Spring Boot framework.
+
+Table of Contents
+Features 
+Technologies Used 
+Prerequisites 
+Getting Started 
+Project Structure 
+Usage 
+API Endpoints 
+Contributing 
+License 
+About 
+
+Features
+Create: Add new records to the database. 
+Read: Retrieve and view existing records. 
+Update: Modify existing records. 
+Delete: Remove records from the database.
+
+Technologies Used
+Java 
+Spring Boot 
+Maven 
+(Any database used: H2 / MySQL / PostgreSQL / etc. – adjust as needed)
+
+Prerequisites
+Before running this project, make sure you have:
+Java Development Kit (JDK) 8 or higher 
+Maven 
+An IDE with Spring Boot support (IntelliJ IDEA, Eclipse, VS Code, etc.) 
+
+Getting Started
+Clone the repository:
+git clone https://github.com/iPlus200/CRUD.git
+Navigate to the project directory:
+cd CRUD
+Build the project using Maven:
+mvn clean install
+
+Usage
+To run the application:
+mvn spring-boot:run
+By default, the application will start on port 8080. You can interact with the CRUD API endpoints using tools such as Postman, curl, or via a browser (where applicable).
+
+API Endpoints
+Here’s an example set of endpoints the application might expose. Adjust paths, request/response schemas according to your code.
+Operation
+HTTP Method
+URL
+Description
+Create
+POST
+/items
+Create a new record
+Read All
+GET
+/items
+Get all records
+Read One
+GET
+/items/{id}
+Get a specific record
+Update
+PUT / PATCH
+/items/{id}
+Update a specific record
+Delete
+DELETE
+/items/{id}
+Delete a specific record
+Note: Replace /items with your actual entity path (e.g., /users, /products) as defined in your controllers.
+
+Project Structure
+Here’s a quick look at the main parts of the project:
+CRUD/
+│
+├── .mvn/                ← Maven wrapper files  
+├── src/                 ← Source code  
+│    └── main/
+│        ├── java/        ← Java source files (controllers, services, models, etc.)  
+│        └── resources/   ← Application properties, configuration, etc.  
+├── pom.xml              ← Maven configuration and dependencies  
+├── mvnw, mvnw.cmd       ← Maven wrapper scripts  
+└── README.md            ← Project documentation  
+
+Contributing
+Contributions are welcome! If you’d like to help improve this project:
+Fork the repository 
+Create a new branch with a descriptive name 
+Make your changes 
+Submit a Pull Request 
+Please make sure to follow good coding practices and include tests / documentation as needed.
+
+About
+A simple Spring Boot demo project illustrating CRUD (Create, Read, Update, Delete) operations. 
