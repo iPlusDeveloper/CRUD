@@ -1,10 +1,10 @@
-package com.iplus.studentManagement;
+package com.ty.SpringBootPostman;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class StudentManagementApplicationTests {
+class SpringBootPostmanApplicationTests {
 
 	@Test
 	void contextLoads() {

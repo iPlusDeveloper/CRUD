@@ -1,13 +1,13 @@
-package com.iplus.studentManagement;
+package com.ty.SpringBootPostman;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class StudentManagementApplication {
+public class SpringBootPostmanApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(StudentManagementApplication.class, args);
+		SpringApplication.run(SpringBootPostmanApplication.class, args);
 	}
 
 }
