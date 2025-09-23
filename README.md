@@ -129,21 +129,6 @@ Please make sure to follow good coding practices and include tests / documentati
 
 ---
 
-## License
-
-Specify the license under which this project is released (e.g., MIT, Apache 2.0). If none is chosen yet, you might add something like:
-
-```
-MIT License
-
-Copyright (c) 2025
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-…
-```
-
----
-
 ## About
 
 A simple Spring Boot demo project illustrating CRUD (Create, Read, Update, Delete) operations.  
